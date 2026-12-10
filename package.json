@@ -1,0 +1,12 @@
+{
+  "name": "playwright-testmu-walkthrough",
+  "version": "1.0.0",
+  "description": "Playwright tests that run on the TestMu AI cloud",
+  "private": true,
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.53.0"
+  }
+}
